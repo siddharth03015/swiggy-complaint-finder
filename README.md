@@ -129,7 +129,7 @@ Full post text and usernames are not published. The data contains paraphrased su
  
 ## Credits
  
-By Chand Aalam. Built with help from Claude, which wrote the code, labelled the published data and drafted the recommendation.
+By Siddharth Verma. Built with help from Claude, which wrote the code, labelled the published data and drafted the recommendation.
  
 Independent student project, not connected with Swiggy.
  
