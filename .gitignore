@@ -1,0 +1,8 @@
+.env
+env.txt
+.env.txt
+private/
+__pycache__/
+# Fresh runs have not been reviewed, so they stay on your computer
+live.html
+data/live_labels.csv

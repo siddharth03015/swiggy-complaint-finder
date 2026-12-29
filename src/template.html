@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should Swiggy fix first?</title>
+<style>
+:root{--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e2e2e2;--bar:#257de0;--soft:#edf4fd}
+@media(prefers-color-scheme:dark){:root{--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--bar:#338ced;--soft:#14263a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:20px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:68ch}.muted{color:var(--ink2);font-size:14px}
+section{margin-top:40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;border-block:1px solid var(--line);padding:20px 0;margin-top:28px}
+.stats b{display:block;font-size:30px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:minmax(150px,300px) 1fr;gap:12px;align-items:center;width:100%;padding:8px;border:0;border-radius:6px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.bar:hover,.bar[aria-pressed=true]{background:var(--soft)}
+.bar:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--bar);outline-offset:2px}
+.track{display:flex;align-items:center;gap:8px}
+.fill{height:16px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+label{font-size:14px;color:var(--ink2);max-width:100%}
+select{display:block;margin-top:4px;max-width:100%;min-height:44px;padding:8px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:14px 0;border-top:1px solid var(--line)}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:560px){.bar{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<main>
+<h1 id="headline"></h1>
+<p id="lead"></p>
+<div class="stats" id="stats"></div>
+
+<section>
+<h2>What Swiggy could fix</h2>
+<p class="muted">Complaints that point to one clear fix. Select a bar to see the posts behind it.</p>
+<div id="fixes"></div>
+</section>
+
+<section>
+<h2>What went wrong first</h2>
+<p class="muted">Each complaint is counted once, under the first thing that failed.</p>
+<div id="cats"></div>
+</section>
+
+<section>
+<h2>The complaints</h2>
+<p class="muted">Summaries are paraphrased. Each links to the original public post.</p>
+<div class="filters">
+<label>Fix<select id="fFix"></select></label>
+<label>What went wrong<select id="fCat"></select></label>
+<label>Severity<select id="fSev"><option value="">All</option><option value="3">3: lost most of the money, or unsafe food</option><option value="2">2: ruined order or small overcharge</option><option value="1">1: annoying</option></select></label>
+</div>
+<p id="count" aria-live="polite"></p>
+<ul id="list"></ul>
+</section>
+
+<section>
+<h2>How far to trust this</h2>
+<p>Reddit over-represents unhappy customers, so these counts compare complaints with each other. They don't show how often Swiggy orders go wrong.</p>
+<p>The posts came from eight keyword searches covering about a year, and the search words affect the totals.</p>
+<p id="cut"></p>
+<p id="agree"></p>
+<p class="muted">Independent student project. Not connected with Swiggy.</p>
+</section>
+</main>
+<script>
+const D=__DATA__;
+const R=D.rows,$=id=>document.getElementById(id);
+const count=(k,v)=>R.filter(r=>r[k]===v).length;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const fixes=Object.keys(D.fixes).filter(k=>k&&count('fix_area',k)).sort((a,b)=>count('fix_area',b)-count('fix_area',a));
+const cats=Object.keys(D.categories).filter(k=>count('category',k)).sort((a,b)=>(a==='G')-(b==='G')||count('category',b)-count('category',a));
+const top1=fixes[0],topRows=R.filter(r=>r.fix_area===top1);
+const HEAD={R:'Swiggy should fix refunds for wrong, missing and bad food first',F:'Swiggy should stop charging customers when its own side fails',N:'Swiggy should fix refunds for orders that never arrive first'};
+$('headline').textContent=HEAD[top1]||'What should Swiggy fix first?';
+$('lead').textContent=!top1?`${R.length} public complaints, none pointing to one clear fix.`:`${topRows.length} of ${R.length} public complaints describe this problem, and ${topRows.filter(r=>r.severity==='3').length} of those ${topRows.length} involved unsafe food or losing most of the money.`;
+[[R.length,'food delivery complaints read'],[count('support_failed','yes'),'say support did not solve it'],[count('sent_to_email','yes'),'were told to send an email instead']]
+.forEach(([n,t])=>{const d=el('div');d.append(el('b','',n),el('span','muted',t));$('stats').append(d)});
+const opt=(s,items)=>{s.append(new Option('All',''));items.forEach(([v,t])=>s.append(new Option(t,v)))};
+opt($('fFix'),fixes.map(k=>[k,D.fixes[k]]));opt($('fCat'),cats.map(k=>[k,D.categories[k]]));
+function bars(box,keys,field,names,select){
+ const max=Math.max(...keys.map(k=>count(field,k)));
+ keys.forEach(k=>{const n=count(field,k),s=R.filter(r=>r[field]===k&&r.severity==='3').length;
+  const b=el('button','bar');b.type='button';b.dataset.key=k;b.title=`${names[k]}: ${n} complaints, ${s} at severity 3`;
+  const t=el('span','track'),f=el('span','fill');f.style.width=`${n/max*75}%`;
+  t.append(f,el('span','num',n));b.append(el('span','',names[k]),t);
+  b.onclick=()=>{const on=select.value===k;$('fFix').value=$('fCat').value=$('fSev').value='';select.value=on?'':k;draw()};
+  box.append(b)})}
+bars($('fixes'),fixes,'fix_area',D.fixes,$('fFix'));bars($('cats'),cats,'category',D.categories,$('fCat'));
+function draw(){
+ const x=$('fFix').value,c=$('fCat').value,s=$('fSev').value;
+ document.querySelectorAll('#fixes .bar').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key===x));
+ document.querySelectorAll('#cats .bar').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key===c));
+ const rows=R.filter(r=>(!x||r.fix_area===x)&&(!c||r.category===c)&&(!s||r.severity===s)).sort((a,b)=>b.date.localeCompare(a.date));
+ $('count').textContent=rows.length?`Showing ${rows.length} of ${R.length}`:'No complaints match these filters.';
+ $('list').replaceChildren(...rows.map(r=>{const li=el('li');li.append(el('div','',r.summary));
+  const m=el('div','muted',`${D.categories[r.category]} · Severity ${r.severity} · ${r.date} · `);
+  const a=el('a','','Original post');a.href=r.link;a.target='_blank';a.rel='noopener noreferrer';m.append(a);li.append(m);return li}))}
+['fFix','fCat','fSev'].forEach(i=>$(i).onchange=draw);draw();
+$('cut').textContent=`${count('text_cut_off','yes')} posts were cut off at 1,000 characters, so some details may be missing.`;
+$('agree').textContent=D.agreement?`The labels were made by AI. On ${D.agreement.rows_checked} randomly chosen posts labelled separately by hand, the main category matched ${D.agreement.category_agreement_pct}% of the time.`:'The labels were made by AI and have not been checked against hand labels yet.';
+</script>
+</body>
+</html>

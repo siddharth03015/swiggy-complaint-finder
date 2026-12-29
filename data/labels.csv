@@ -1,0 +1,104 @@
+﻿id,date,subreddit,category,severity,support_failed,fix_area,sent_to_email,text_cut_off,summary,link
+1,2026-12-28,swiggy,A,3,yes,R,yes,no,"Ordered nuggets, got a burger and a McPuff; days of chasing support, no refund",https://www.reddit.com/r/swiggy/comments/1yvk4pf/i_received_the_wrong_order_and_i_still_have_no/
+2,2026-12-24,hyderabad,C,3,yes,N,no,no,Rider marked the order delivered and left; support said to contact the rider,https://www.reddit.com/r/hyderabad/comments/1yso12h/fraud_swiggy_no_customer_care/
+5,2026-12-23,swiggy,A,3,yes,R,no,no,"Two large cakes worth Rs 2,800 replaced by two cupcakes; offered Rs 400",https://www.reddit.com/r/swiggy/comments/1yrznrd/2800_worth_of_items_missing_and_swiggy_customer/
+9,2026-12-21,hyderabad,C,2,yes,,no,no,"Late-night orders repeatedly not delivered, each time with an accident excuse",https://www.reddit.com/r/hyderabad/comments/1yqbo0n/avoid_swiggy_for_late_night_orders/
+11,2026-12-20,swiggy,B,1,not mentioned,,no,yes,Rider ran a personal errand mid-order; delivery took an hour,https://www.reddit.com/r/swiggy/comments/1ypmfo5/zomato_and_swiggy_delayed_order_delivery_service/
+12,2026-12-20,swiggy,D,1,not mentioned,,no,no,Membership promises a zero platform fee but the cart still shows one,https://www.reddit.com/r/swiggy/comments/1yphosi/platform_fee_not_became_zero/
+13,2026-12-19,bangalorefoodies,A,3,yes,R,no,no,Completely wrong order worth Rs 572; offered Rs 245,https://www.reddit.com/r/bangalorefoodies/comments/1yoyxnv/swiggy_delivered_an_entirely_wrong_order_worth/
+15,2026-12-15,swiggy,B,2,not mentioned,,no,no,ETA stuck at 10 minutes for an hour at night; customer gave up,https://www.reddit.com/r/swiggy/comments/1yls03h/is_waiting_1_hour_for_your_order_really_justified/
+16,2026-12-14,swiggy,A,3,yes,R,yes,no,Wrong dosa; refund refused because a few bites were eaten,https://www.reddit.com/r/swiggy/comments/1ykq3m3/swiggy_customer_care_is_shit/
+17,2026-12-13,swiggy,A,3,yes,R,yes,yes,"Incorrect order with photo proof; chat closed, then compensation refused by email",https://www.reddit.com/r/swiggy/comments/1yjvf6p/swiggys_own_customer_service_agents_are_out_here/
+18,2026-12-10,swiggy,G,1,not mentioned,,no,no,Phone blocked the rider's masked number as spam and the rider got angry,https://www.reddit.com/r/swiggy/comments/1yhisk2/phone_autoblocked_swiggy_call_as_spam_delivery/
+19,2026-12-09,swiggy,B,1,not mentioned,,no,no,"ETA rises after payment, turning 30 minutes into 50",https://www.reddit.com/r/swiggy/comments/1ygqvqy/swiggys_delivery_dark_patterns/
+20,2026-12-08,swiggy,B,2,not mentioned,,no,yes,Rider had a puncture and the order was not reassigned,https://www.reddit.com/r/swiggy/comments/1yg41mz/swiggy_order_delayed_due_to_delivery_partners/
+25,2026-11-26,swiggy,A,2,yes,R,no,no,Birthday cake missing its message and name board; only a Rs 100 coupon offered,https://www.reddit.com/r/swiggy/comments/1y5xv9w/swiggy_refused_a_refund_and_is_offering_just_a/
+26,2026-11-26,swiggy,E,2,yes,,no,no,"Cold, stale fries; support did not ask for photos",https://www.reddit.com/r/swiggy/comments/1y69chf/swiggy_recieved_stale_food/
+27,2026-11-25,swiggy,A,2,yes,R,no,no,Customer says the item was wrong; support insists it was correct,https://www.reddit.com/r/swiggy/comments/1y531b5/wrong_item_delivered_support_says_correct_item/
+28,2026-11-23,swiggy,G,1,yes,,no,yes,A Rs 20 tip did not reach the rider's wallet,https://www.reddit.com/r/swiggy/comments/1y3pjv6/caught_swiggyrapido_stealing_delivery_partners/
+29,2026-11-21,swiggy,A,2,yes,F,no,yes,"One of four combos arrived; customer pushed to cancel, then saw cancellation charges",https://www.reddit.com/r/swiggy/comments/1y205ll/missing_items_duped_to_cancel_the_order_by_the/
+34,2026-11-11,swiggy,D,1,not mentioned,,no,no,Objects to a platform fee that does not go to the rider,https://www.reddit.com/r/swiggy/comments/1xt873s/delivery_charges_vs_platform_fees/
+35,2026-11-10,LegalAdviceIndia,E,3,yes,R,no,yes,Stale sweets sent as a gift; refund refused by template replies,https://www.reddit.com/r/LegalAdviceIndia/comments/1xsnwrq/swiggy_denied_refund_for_a_ruined_stale_sweets/
+36,2026-11-09,swiggy,F,3,yes,F,no,no,Long wait with no rider; told cancelling means zero refund,https://www.reddit.com/r/swiggy/comments/1xre91k/i_hate_swiggy_i_cant_even_cancel_my_order_in_peace/
+37,2026-11-07,bangalorefoodies,D,1,not mentioned,,no,no,Menu markups and stacked fees make regular orders feel overpriced,https://www.reddit.com/r/bangalorefoodies/comments/1xq427s/are_swiggy_zomato_even_worth_it_anymore/
+38,2026-11-07,swiggy,F,3,yes,,no,yes,Accidental one-tap order; fee rose from 50% to 100% within minutes,https://www.reddit.com/r/swiggy/comments/1xqdqpv/a_very_bad_experience_with_swiggy/
+39,2026-11-03,swiggy,B,2,yes,,no,no,Rider still not there after an hour; asked support to cancel,https://www.reddit.com/r/swiggy/comments/1xmuxev/swiggy_support_pathetic_agents_dont_even_listen/
+40,2026-11-01,swiggy,E,3,yes,R,yes,no,Broken seals and missing food on a Rs 610 order; offered Rs 123,https://www.reddit.com/r/swiggy/comments/1xl8e24/swiggy_delivery_partner_ate_my_food_broke_the/
+41,2026-11-01,hyderabad,B,2,not mentioned,,no,yes,"20-25 minute ETA became over 1.5 hours, combined with another order",https://www.reddit.com/r/hyderabad/comments/1xl4uv9/swiggy_delivering_with_toing/
+42,2026-11-01,swiggy,C,3,yes,N,no,no,Rs 700 order never delivered; refund refused,https://www.reddit.com/r/swiggy/comments/1xl8i6d/swiggy_didnt_deliver_my_700_rupees_order_now/
+43,2026-11-01,mumbai,D,2,yes,,no,yes,Menu prices 50% higher than another app despite paid membership,https://www.reddit.com/r/mumbai/comments/1xlbxgx/swiggy_one_blck_says_i_saved_88_same_restaurant/
+44,2026-10-31,swiggy,F,3,yes,,no,yes,"Wrong outlet picked; cancelled within a minute, fee went from 50% to 100% while stuck with the bot",https://www.reddit.com/r/swiggy/comments/1xkicrt/ordered_from_the_wrong_outlet_tried_cancelling_in/
+45,2026-10-26,swiggy,A,2,yes,R,no,yes,Bowl arrived without its toppings; Rs 46 refunded,https://www.reddit.com/r/swiggy/comments/1xfr4n2/swiggy_delivered_an_incomplete_order_and_offered/
+46,2026-10-26,swiggy,F,2,yes,,no,yes,"Free cancellation was available, but lapsed while support kept the customer waiting",https://www.reddit.com/r/swiggy/comments/1xg89b9/swiggy_agent_called_me_to_tell_what_to_type_in/
+47,2026-10-26,swiggy,A,3,yes,R,no,no,Item never delivered; refund refused,https://www.reddit.com/r/swiggy/comments/1xfmpez/swiggy_atrocities_refund_denied/
+50,2026-10-21,swiggy,B,2,yes,F,no,yes,Food ready but no rider; no reasonable option to cancel with a refund,https://www.reddit.com/r/swiggy/comments/1xbrxzv/food_ready_delivery_partner_missing_who_is/
+52,2026-10-20,swiggy,A,2,yes,,no,no,Item worth almost Rs 300 missing; third mistake for this customer,https://www.reddit.com/r/swiggy/comments/1xaxv2u/nonexistent_customer_support/
+57,2026-10-05,indiranagar,C,3,yes,,no,no,"Rs 2,000 order not delivered; refund took about two weeks",https://www.reddit.com/r/indiranagar/comments/1wyi4p8/swiggy_delivery_agents_stealing_orders_at_night/
+61,2026-10-01,swiggy,C,2,yes,,no,yes,Support cancelled the order after being told not to,https://www.reddit.com/r/swiggy/comments/1wv7kfs/swiggy_cancelled_my_order_after_i_explicitly_told/
+62,2026-09-30,swiggy,C,3,yes,F,no,yes,"Order cancelled on the customer, full fee charged; refunded after a public post",https://www.reddit.com/r/swiggy/comments/1wubqqp/delivery_guy_lied_i_asked_to_cancel_swiggy_backed/
+64,2026-09-26,swiggy,C,3,yes,N,yes,no,Marked delivered but never received; refund refused,https://www.reddit.com/r/swiggy/comments/1wqxsv1/swiggy_is_having_poor_customer_support/
+65,2026-09-26,swiggy,C,2,yes,,no,yes,"Rider stopped moving, arrived late, then the order was cancelled",https://www.reddit.com/r/swiggy/comments/1wr4ru3/swiggy_rider_stationary_for_15_mins_arrived_late/
+66,2026-09-24,TwentiesIndia,A,3,yes,R,no,no,Fish sent instead of chicken; compensation refused,https://www.reddit.com/r/TwentiesIndia/comments/1wovgyv/swiggy_scammed_me_and_is_now_denying_compensation/
+67,2026-09-24,swiggy,A,2,yes,R,no,no,Items missing; coupon given that worked on almost nothing,https://www.reddit.com/r/swiggy/comments/1wotjgy/swiggy_black_member_horrible_experience/
+68,2026-09-21,swiggy,B,1,yes,,no,no,Order late; support chat did not help,https://www.reddit.com/r/swiggy/comments/1wm6ke1/swiggy_support_has_crazy_incompetence/
+69,2026-09-18,swiggy,A,3,yes,R,no,no,Entirely different and incomplete dish; no help from support,https://www.reddit.com/r/swiggy/comments/1wjx558/ordered_something_but_got_entirely_different_and/
+70,2026-09-17,LegalAdviceIndia,D,1,not mentioned,,no,no,Questions whether the packaging fee is legal,https://www.reddit.com/r/LegalAdviceIndia/comments/1wijpla/packaging_fee_on_swiggy_is_it_legal/
+73,2026-09-11,swiggy,B,1,not mentioned,,no,no,Almost every recent order 15-20 minutes late,https://www.reddit.com/r/swiggy/comments/1wdnl31/whats_going_on_with_swiggy_lately/
+75,2026-09-09,LegalAdviceIndia,A,2,yes,R,no,yes,"Missing wrap; refused twice, refunded after a consumer helpline complaint",https://www.reddit.com/r/LegalAdviceIndia/comments/1wbfp9k/swiggy_refused_to_refund_for_missing_item_in/
+80,2026-08-27,swiggy,F,2,yes,F,no,no,No food after 1.5 hours; asked for a Rs 163 cancellation fee before a supervisor refunded it,https://www.reddit.com/r/swiggy/comments/1vznv7c/swiggy_generously_offered_me_to_pay_rs_163/
+81,2026-08-26,indianrailways,B,2,not mentioned,,no,yes,Train orders scheduled for hours after the train had left the station,https://www.reddit.com/r/indianrailways/comments/1vysyl2/my_experience_with_swiggy_order_food_on_train/
+82,2026-08-26,swiggy,F,3,yes,F,no,yes,Already-late order cancelled by accident in chat; no food and no refund,https://www.reddit.com/r/swiggy/comments/1vz6aei/swiggys_ai_support_cancelled_my_order/
+85,2026-08-21,swiggy,D,1,not mentioned,,no,no,Same order costs Rs 120-150 more than on another app,https://www.reddit.com/r/swiggy/comments/1vu5s4x/finally_moved_away_from_swiggy/
+86,2026-08-18,swiggy,F,2,yes,F,no,no,"Restaurant asked to cancel as items were unavailable; customer charged in full, refunded after pushing",https://www.reddit.com/r/swiggy/comments/1vrx4zf/i_won_against_the_support_hell_of_swiggy/
+88,2026-08-13,gurgaon,D,1,not mentioned,,no,yes,Packaging and other charges hidden inside the tax line,https://www.reddit.com/r/gurgaon/comments/1vn9wro/swiggy_hidden_charges/
+92,2026-08-11,swiggy,C,2,yes,,no,no,"Late order was picked up by someone else, then cancelled",https://www.reddit.com/r/swiggy/comments/1vlchg2/swiggy_undelivered_food_and_wasted_time/
+93,2026-08-05,swiggy,G,2,yes,,no,no,Says no refund has ever been given,https://www.reddit.com/r/swiggy/comments/1vg20dw/swiggys_refund_policy_is_garbagenot_a_single/
+94,2026-08-04,swiggy,E,3,yes,R,no,no,Dead insect and hair in biryani; no money back,https://www.reddit.com/r/swiggy/comments/1vf9hcn/got_contaminated_food_and_swiggy_wont_offer/
+95,2026-08-03,swiggy,F,2,yes,F,no,yes,"Rider refused the pickup; customer charged a 100% cancellation fee, later refunded",https://www.reddit.com/r/swiggy/comments/1vepwkx/swiggy_charged_me_100_cancellation_fee_after/
+96,2026-07-27,swiggy,B,1,yes,,no,no,70 minutes instead of 20,https://www.reddit.com/r/swiggy/comments/1v8c9u3/great_customer_service_by_swiggy/
+97,2026-07-26,swiggy,F,2,yes,F,no,yes,ETA jumped from 15 to 59 minutes after payment; Rs 102 charged to cancel,https://www.reddit.com/r/swiggy/comments/1v74ffa/swiggytoing_charged_me_102_because_their_app/
+100,2026-07-22,swiggy,D,1,yes,,yes,no,A Rs 2 tip was added that the customer says they did not choose,https://www.reddit.com/r/swiggy/comments/1v3c4b0/swiggy_seems_to_be_adding_extra_charges_beyond/
+101,2026-07-16,swiggy,D,1,not mentioned,,no,yes,Tax amount on the bill has no breakdown,https://www.reddit.com/r/swiggy/comments/1uxwwh4/swiggy_charged_9741_as_unexplained_taxes_on_a/
+104,2026-07-10,swiggy,F,2,yes,F,no,no,No rider for half an hour; cancelled with a fee nobody mentioned,https://www.reddit.com/r/swiggy/comments/1usq72r/cancellation_fee_charged_without_confirmation/
+106,2026-07-03,swiggy,D,1,not mentioned,,no,no,New fee types keep being added,https://www.reddit.com/r/swiggy/comments/1umdizb/swiggy_is_adding_new_fees_every_month/
+107,2026-06-28,swiggy,F,3,yes,F,no,no,"Told the item was out of stock and refund agreed, then refund withdrawn",https://www.reddit.com/r/swiggy/comments/1uhuycn/swiggy_said_they_will_refund_order_because_item/
+108,2026-06-26,swiggy,E,2,yes,R,no,yes,Replacement item never came and the food was inedibly salty,https://www.reddit.com/r/swiggy/comments/1ugef9p/ordered_dinner_through_swiggy_got_an_inedible/
+110,2026-06-26,swiggy,E,2,yes,R,no,no,"Very oily, tasteless food; refund refused",https://www.reddit.com/r/swiggy/comments/1uft2ml/refund_refused_for_such_pathetic_food_quality_no/
+111,2026-06-25,swiggy,C,2,yes,,no,no,Rider had an accident; an hour later support kept offering the same options,https://www.reddit.com/r/swiggy/comments/1uf6p4o/swiggy_driver_met_with_an_accident_and_customer/
+113,2026-06-21,swiggy,E,3,yes,R,no,no,Smelly chicken; support only passed on feedback,https://www.reddit.com/r/swiggy/comments/1ubmpvo/stale_chicken_delivered_no_accountability_by/
+115,2026-06-09,Bhopal,E,3,yes,R,no,yes,Contaminated food with photo proof; refund denied,https://www.reddit.com/r/Bhopal/comments/1u0yvw9/swiggy_delivered_hazardous_contaminated/
+116,2026-06-07,swiggy,B,2,yes,F,no,no,20-30 minute ETA became almost an hour; cancellation refused,https://www.reddit.com/r/swiggy/comments/1tzcu9b/placed_an_order_that_showed_delivery_time_as_2030/
+118,2026-05-30,swiggy,F,2,yes,F,no,no,Restaurant asked the customer to cancel; Swiggy wanted Rs 521 to do it,https://www.reddit.com/r/swiggy/comments/1trzf6i/swiggys_toing_ka_cancellation_policy_is_so_unfair/
+119,2026-05-27,manipal,E,3,not mentioned,,no,yes,"Stale, dry chicken and a missing piece",https://www.reddit.com/r/manipal/comments/1tpepbt/received_stale_food_and_incorrect_portion_from/
+121,2026-05-13,swiggy,E,3,yes,R,no,yes,Undercooked chicken; refunded only after emailing the grievance officer,https://www.reddit.com/r/swiggy/comments/1tbw6mz/no_refunds_or_actions_from_swiggy_heres_what_you/
+123,2026-05-06,hyderabad,E,3,not mentioned,,no,yes,Birthday cake sour and stale,https://www.reddit.com/r/hyderabad/comments/1t5l5vf/swiggy_delivered_a_stale_birthday_cake_from_swiss/
+124,2026-05-04,swiggy,C,3,yes,F,no,no,Rider never delivered and cancelled; full amount charged,https://www.reddit.com/r/swiggy/comments/1t3lnz2/delivery_guy_said_about_slight_delay_in_delivery/
+125,2026-05-03,swiggy,A,2,yes,R,no,no,Smaller item sent; refund agreed but chat closed before it was paid,https://www.reddit.com/r/swiggy/comments/1t2srv5/wrong_order_and_they_agreed_on_refundbht_how_to/
+126,2026-05-02,BangaloreSocial,G,2,yes,,no,yes,One item unavailable; support slow and confusing about replacing it,https://www.reddit.com/r/BangaloreSocial/comments/1t1nxt4/swiggy_has_become_a_disaster_even_for_high_value/
+127,2026-04-30,swiggy,B,2,yes,,no,no,Nearly two hours; food cold and chat closed,https://www.reddit.com/r/swiggy/comments/1szjkso/ordered_food_at_737_delivered_at_930_the_response/
+128,2026-04-28,TeenIndia,D,1,not mentioned,,no,no,Flatmates see different prices for the same item,https://www.reddit.com/r/TeenIndia/comments/1sy75wi/is_swiggy_charging_different_prices_for_different/
+129,2026-04-27,swiggy,D,1,not mentioned,,no,no,Budget app costs the same as the main app,https://www.reddit.com/r/swiggy/comments/1swvjxa/toing_claims_no_platform_fee_lowest_prices/
+130,2026-04-21,swiggy,F,3,yes,,yes,yes,"Order placed by mistake, cancelled in 1-2 minutes; 100% fee",https://www.reddit.com/r/swiggy/comments/1srlils/swiggy_charged_100_cancellation_fee_even_though_i/
+134,2026-04-14,swiggy,B,2,yes,,no,yes,No rider for 1.5 hours; offered an Rs 80 voucher,https://www.reddit.com/r/swiggy/comments/1sl5obm/swiggy_delay_of_15_hours_in_bangalore_with_no/
+135,2026-04-10,swiggy,C,3,yes,N,yes,no,Marked delivered but not received; refunded after a consumer helpline complaint,https://www.reddit.com/r/swiggy/comments/1shh12z/swiggy_didnt_deliver_my_order_but_consumer_forum/
+137,2026-04-05,swiggy,B,2,not mentioned,,no,no,ETA kept moving; no food after more than 1.5 hours,https://www.reddit.com/r/swiggy/comments/1sd1ks0/never_order_food_from_swiggy/
+140,2026-03-30,swiggy,C,2,yes,,no,yes,Rider stuck in one place for hours; cancelled with a refund that evening,https://www.reddit.com/r/swiggy/comments/1s7q5bm/swiggy_order_stuck_since_130_pm_dont_they_check/
+141,2026-03-26,swiggy,C,3,yes,N,yes,no,Asked rider to cancel; marked delivered instead and refund denied,https://www.reddit.com/r/swiggy/comments/1s4aca9/asked_swiggy_rider_to_cancel_order_he_marked_it/
+143,2026-03-24,swiggy,D,1,not mentioned,,no,no,Platform fee raised to Rs 17.58,https://www.reddit.com/r/swiggy/comments/1s26ftu/swiggy_platform_fee_is_now_1758/
+144,2026-03-23,swiggy,C,3,yes,F,no,yes,"Order cancelled midway, customer blamed and billed a cancellation fee",https://www.reddit.com/r/swiggy/comments/1s1jevm/swiggy_took_1498_for_my_order_cancelled_it_midway/
+145,2026-03-23,kolkata,D,1,not mentioned,,no,yes,Budget app cost Rs 59 more than the main app for the same order,https://www.reddit.com/r/kolkata/comments/1s1nvjn/exposed_the_affordable_food_toing_scam_by_swiggy/
+146,2026-03-20,swiggy,B,1,not mentioned,,no,no,Over an hour for a restaurant 3.2 km away,https://www.reddit.com/r/swiggy/comments/1ryxe8l/toing_by_swiggy_rant_for_late_delivery/
+147,2026-03-19,Chennai,B,2,not mentioned,,no,no,Paid for express delivery; rider delivered three other orders first,https://www.reddit.com/r/Chennai/comments/1rxqme4/swiggy_deliveries_are_getting_worse_by_day_anyone/
+148,2026-03-19,TeenIndia,D,1,not mentioned,,no,no,Shocked by the charges on a small order,https://www.reddit.com/r/TeenIndia/comments/1ry1kvp/what_is_this_behaviour_swiggy_gng_what_are_these/
+150,2026-03-11,swiggy,A,2,yes,R,yes,no,"Missing fries; refund refused, Rs 100 coupon offered",https://www.reddit.com/r/swiggy/comments/1rqq6vk/no_refund_for_missing_items/
+153,2026-03-01,swiggy,E,2,yes,R,no,no,"Cold, stale meal and spilled drink; no compensation",https://www.reddit.com/r/swiggy/comments/1riaxfb/just_ordered_a_meal_from_swiggy_and_received_the/
+154,2026-02-27,swiggy,A,3,yes,R,no,yes,Cheaper dish sent; photos ignored because the restaurant confirmed the order,https://www.reddit.com/r/swiggy/comments/1rg3tma/swiggys_customer_service_is_basically_daylight/
+155,2026-02-21,swiggy,A,2,yes,R,no,no,One of three burgers missing; Rs 60 coupon with a minimum spend,https://www.reddit.com/r/swiggy/comments/1raovzs/missing_items_order_delayed_by_an_hour/
+157,2026-02-15,swiggy,B,2,yes,,no,no,"One order spilled, the next took 80 minutes; no human agent",https://www.reddit.com/r/swiggy/comments/1r5b214/it_has_become_impossible_to_talk_to_swiggys/
+158,2026-02-15,Frugal_Ind,D,1,not mentioned,,no,no,Platform and packaging fees of Rs 55 on one item,https://www.reddit.com/r/Frugal_Ind/comments/1r5gfrg/is_this_time_to_stop_using_swiggy/
+159,2026-02-09,swiggy,C,2,yes,F,no,yes,Order cancelled without notice; blocked until a Rs 171 fee is paid,https://www.reddit.com/r/swiggy/comments/1r0ku9s/swiggy_cancelled_my_order_blamed_me_and_now_wants/
+160,2026-02-04,swiggy,E,3,yes,R,no,no,Spoiled food; Rs 11 refunded,https://www.reddit.com/r/swiggy/comments/1qvgwn2/swiggy_fraud_delivered_spoiled_food_then_refund/
+162,2026-01-28,pune,B,2,not mentioned,,no,no,Still waiting after more than 1.5 hours; rider unreachable,https://www.reddit.com/r/pune/comments/1qpaptb/do_not_order_from_swiggy/
+163,2026-01-27,fuckswiggy,A,3,yes,R,no,yes,Veg rolls from another brand instead of a chicken bowl; refund denied,https://www.reddit.com/r/fuckswiggy/comments/1qodemz/swiggy_delivered_a_completely_different_order_and/
+165,2026-01-19,chennaicity,A,3,yes,R,yes,yes,Unrecognisable food instead of two rolls; told to send an email,https://www.reddit.com/r/chennaicity/comments/1qh5fil/beware_ordering_from_swiggy/
+168,2026-01-03,swiggy,C,2,yes,,no,yes,Restaurant was closed; 25 minutes to reach an agent,https://www.reddit.com/r/swiggy/comments/1q33uyw/swiggy_order_failed_after_1_hour_of_waiting_is_a/
